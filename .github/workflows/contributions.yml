@@ -13,21 +13,49 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&bg_color=121c30&title_color=a5b4fc&text_color=cbd5e1&icon_color=5eead4
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+      - name: Generate public repository language distribution
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=121c30&title_color=a5b4fc&text_color=cbd5e1
+          path: assets/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+      - name: Generate contribution activity graph
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/activity.py
       - uses: Platane/snk/svg-only@v3
+        continue-on-error: true
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             assets/snake.svg?palette=github-dark&color_snake=%235eead4&color_dots=%23151d31,%2323304b,%233b3972,%236652b0,%23a78bfa
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
       - name: Save generated visuals
         run: |
-          cp profile-3d-contrib/profile-night-rainbow.svg assets/contribution-3d.svg
+          if [ -s profile-3d-contrib/profile-night-rainbow.svg ]; then
+            cp profile-3d-contrib/profile-night-rainbow.svg assets/contribution-3d.svg
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/snake.svg assets/contribution-3d.svg
+          git add assets/snake.svg assets/contribution-3d.svg assets/stats.svg assets/top-langs.svg assets/activity.svg
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh generated contribution visuals'
             git push

@@ -26,7 +26,7 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ### Programming
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="58" height="58" alt="Python" /><br /><b>Python</b></td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="58" height="58" alt="Java" /><br /><b>Java</b></td>
@@ -37,7 +37,7 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ### Artificial Intelligence & Data
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" width="58" height="58" alt="OpenCV" /><br /><b>OpenCV</b></td>
     <td align="center" width="25%"><img src="assets/icon-paddleocr.svg" width="58" height="58" alt="PaddleOCR" /><br /><b>PaddleOCR</b></td>
@@ -54,7 +54,7 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ### Web & Application Development
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="58" height="58" alt="HTML5" /><br /><b>HTML5</b></td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="58" height="58" alt="CSS3" /><br /><b>CSS3</b></td>
@@ -65,7 +65,7 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ### Software Engineering & Tools
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="58" height="58" alt="Git" /><br /><b>Git</b></td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="58" height="58" alt="GitHub" /><br /><b>GitHub</b></td>
@@ -82,7 +82,7 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ## 03 — Project Experiments
 
-### LAB 001 / [AI-Powered Answer Sheet Evaluation System](https://github.com/Shruti-Mishra-7/AI-Powered-Answer-Sheet-Evaluation-System)
+### [AI-Powered Answer Sheet Evaluation System](https://github.com/Shruti-Mishra-7/AI-Powered-Answer-Sheet-Evaluation-System)
 
 ![In development](https://img.shields.io/badge/Status-In_Development-0E7490?style=flat-square) ![Individual project](https://img.shields.io/badge/Type-Individual-4338CA?style=flat-square)
 
@@ -99,14 +99,14 @@ Faculty-assistive handwritten answer sheet evaluation using computer vision and 
 
 **Stack:** Python · OpenCV · PaddleOCR · pypdfium2 · Pillow · pytest
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top"><b>LAB 002 / EquiFlow</b><br /><a href="https://github.com/Shruti-Mishra-7/EquiFlow"><img src="assets/project-equiflow.svg" width="100%" alt="EquiFlow conceptual architecture" /></a><br />IoT-enabled retrofit hydraulic digital twin for smart water distribution and monitoring.<br /><b>IoT · Digital Twin · Analytics</b><br /><a href="https://github.com/Shruti-Mishra-7/EquiFlow">Repository ↗</a></td>
-    <td width="50%" valign="top"><b>LAB 003 / DesiMoo</b><br /><a href="https://github.com/Shruti-Mishra-7/DesiMoo-App"><img src="assets/project-desimoo.svg" width="100%" alt="DesiMoo project overview" /></a><br />Indian cattle breed recognition app; contributed to dataset preparation, model training and Flutter integration.<br /><b>Flutter · TensorFlow Lite</b><br /><a href="https://github.com/Shruti-Mishra-7/DesiMoo-App">Repository ↗</a></td>
+    <td width="50%" valign="top"><b>EquiFlow</b><br /><a href="https://github.com/Shruti-Mishra-7/EquiFlow"><img src="assets/project-equiflow.svg" width="100%" alt="EquiFlow conceptual architecture" /></a><br />IoT-enabled retrofit hydraulic digital twin for smart water distribution and monitoring.<br /><b>IoT · Digital Twin · Analytics</b><br /><a href="https://github.com/Shruti-Mishra-7/EquiFlow">Repository ↗</a></td>
+    <td width="50%" valign="top"><b>DesiMoo</b><br /><a href="https://github.com/Shruti-Mishra-7/DesiMoo-App"><img src="assets/project-desimoo.svg" width="100%" alt="DesiMoo project overview" /></a><br />Indian cattle breed recognition app; contributed to dataset preparation, model training and Flutter integration.<br /><b>Flutter · TensorFlow Lite</b><br /><a href="https://github.com/Shruti-Mishra-7/DesiMoo-App">Repository ↗</a></td>
   </tr>
   <tr>
-    <td valign="top"><b>LAB 004 / ChronosOptima</b><br />Timetable generation and scheduling optimization using genetic algorithms.<br /><b>Python · DEAP · React</b></td>
-    <td valign="top"><b>LAB 005 / MHT-CET College Predictor</b><br />Data-driven college recommendation using MHT-CET datasets.<br /><b>Java · SQL · JDBC</b></td>
+    <td valign="top"><b>ChronosOptima</b><br /><img src="assets/project-chronosoptima.svg" width="100%" alt="Constraints, genetic search and timetable" /><br />Timetable generation and scheduling optimization using genetic algorithms.<br /><b>Python · DEAP · React</b></td>
+    <td valign="top"><b>MHT-CET College Predictor</b><br /><img src="assets/project-college-predictor.svg" width="100%" alt="CET data, filtering and college recommendations" /><br />Data-driven college recommendation using MHT-CET datasets.<br /><b>Java · SQL · JDBC</b></td>
   </tr>
 </table>
 
@@ -154,12 +154,12 @@ Studied AI workloads, machine learning, computer vision and responsible AI.
 ## 08 — GitHub Telemetry
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shruti-Mishra-7&amp;show_icons=true&amp;hide_border=true&amp;bg_color=121c30&amp;title_color=a5b4fc&amp;text_color=cbd5e1&amp;icon_color=5eead4" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruti-Mishra-7&amp;layout=compact&amp;hide_border=true&amp;bg_color=121c30&amp;title_color=a5b4fc&amp;text_color=cbd5e1" alt="Public repository language distribution" />
+  <img width="49%" src="assets/stats.svg" alt="GitHub statistics" />
+  <img width="49%" src="assets/top-langs.svg" alt="Public repository language distribution" />
   <br />
   <img width="90%" src="https://streak-stats.demolab.com?user=Shruti-Mishra-7&amp;hide_border=true&amp;background=121C30&amp;ring=818CF8&amp;fire=5EEAD4&amp;currStreakLabel=A5B4FC&amp;sideLabels=A5B4FC&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;dates=94A3B8" alt="GitHub contribution streak" />
   <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shruti-Mishra-7&amp;bg_color=121c30&amp;color=a5b4fc&amp;line=818cf8&amp;point=5eead4&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="assets/activity.svg" alt="GitHub contribution activity graph" />
 </div>
 
 ### 3D Contribution Calendar
