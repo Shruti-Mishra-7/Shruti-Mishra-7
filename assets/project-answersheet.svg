@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+<title>LAB 001 / ANSWER EVALUATION</title><rect x="1" y="1" width="798" height="218" rx="16" fill="#121c30" stroke="#343a60"/>
+<text x="25" y="37" font-family="monospace" font-size="17" fill="#a5b4fc">LAB 001 / ANSWER EVALUATION</text>
+<rect x="25.0" y="65" width="163.5" height="105" rx="9" fill="#1b2641" stroke="#5eead4" stroke-opacity=".6"/>
+<path d="M89.75 83h25l10 10v36h-35z M114.75 83v10h10 M96.75 105h21 M96.75 114h21" stroke="#5eead4" fill="none" stroke-width="2"/>
+<text x="106.75" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">PDF loader</text>
+<path d="M192.5 115h15l-5 -5m5 5l-5 5" stroke="#818cf8" fill="none" stroke-width="2"/>
+<rect x="212.5" y="65" width="163.5" height="105" rx="9" fill="#1b2641" stroke="#5eead4" stroke-opacity=".6"/>
+<circle cx="294.25" cy="105" r="19" fill="none" stroke="#5eead4" stroke-width="2"/><path d="M284.25 105h20 M294.25 95v20" stroke="#5eead4" stroke-width="2"/><circle cx="294.25" cy="105" r="3" fill="#5eead4"/>
+<text x="294.25" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Render</text>
+<path d="M380.0 115h15l-5 -5m5 5l-5 5" stroke="#818cf8" fill="none" stroke-width="2"/>
+<rect x="400.0" y="65" width="163.5" height="105" rx="9" fill="#1b2641" stroke="#a5b4fc" stroke-opacity=".6"/>
+<circle cx="481.75" cy="105" r="19" fill="none" stroke="#a5b4fc" stroke-width="2"/><path d="M471.75 105h20 M481.75 95v20" stroke="#a5b4fc" stroke-width="2"/><circle cx="481.75" cy="105" r="3" fill="#a5b4fc"/>
+<text x="481.75" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Vision / OCR</text>
+<path d="M567.5 115h15l-5 -5m5 5l-5 5" stroke="#818cf8" fill="none" stroke-width="2"/>
+<rect x="587.5" y="65" width="163.5" height="105" rx="9" fill="#1b2641" stroke="#a5b4fc" stroke-opacity=".6"/>
+<circle cx="669.25" cy="105" r="19" fill="none" stroke="#a5b4fc" stroke-width="2"/><path d="M659.25 105h20 M669.25 95v20" stroke="#a5b4fc" stroke-width="2"/><circle cx="669.25" cy="105" r="3" fill="#a5b4fc"/>
+<text x="669.25" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Evaluation</text>
+<text x="25" y="199" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8">Target architecture — PDF loading and rendering implemented</text></svg>

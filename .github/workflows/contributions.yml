@@ -1,0 +1,34 @@
+name: Refresh contribution visuals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 1 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: profile-contribution-visuals
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-dark&color_snake=%235eead4&color_dots=%23151d31,%2323304b,%233b3972,%236652b0,%23a78bfa
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Save generated visuals
+        run: |
+          cp profile-3d-contrib/profile-night-rainbow.svg assets/contribution-3d.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/snake.svg assets/contribution-3d.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh generated contribution visuals'
+            git push
+          fi

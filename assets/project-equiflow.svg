@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+<title>LAB 002 / EQUIFLOW</title><rect x="1" y="1" width="798" height="218" rx="16" fill="#121c30" stroke="#343a60"/>
+<text x="25" y="37" font-family="monospace" font-size="17" fill="#a5b4fc">LAB 002 / EQUIFLOW</text>
+<rect x="25.0" y="65" width="226.0" height="105" rx="9" fill="#1b2641" stroke="#5eead4" stroke-opacity=".6"/>
+<circle cx="138.0" cy="105" r="19" fill="none" stroke="#5eead4" stroke-width="2"/><path d="M128.0 105h20 M138.0 95v20" stroke="#5eead4" stroke-width="2"/><circle cx="138.0" cy="105" r="3" fill="#5eead4"/>
+<text x="138.0" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Sensors</text>
+<path d="M255.0 115h15l-5 -5m5 5l-5 5" stroke="#818cf8" fill="none" stroke-width="2"/>
+<rect x="275.0" y="65" width="226.0" height="105" rx="9" fill="#1b2641" stroke="#5eead4" stroke-opacity=".6"/>
+<circle cx="388.0" cy="105" r="19" fill="none" stroke="#5eead4" stroke-width="2"/><path d="M378.0 105h20 M388.0 95v20" stroke="#5eead4" stroke-width="2"/><circle cx="388.0" cy="105" r="3" fill="#5eead4"/>
+<text x="388.0" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Edge nodes</text>
+<path d="M505.0 115h15l-5 -5m5 5l-5 5" stroke="#818cf8" fill="none" stroke-width="2"/>
+<rect x="525.0" y="65" width="226.0" height="105" rx="9" fill="#1b2641" stroke="#5eead4" stroke-opacity=".6"/>
+<circle cx="638.0" cy="105" r="19" fill="none" stroke="#5eead4" stroke-width="2"/><path d="M628.0 105h20 M638.0 95v20" stroke="#5eead4" stroke-width="2"/><circle cx="638.0" cy="105" r="3" fill="#5eead4"/>
+<text x="638.0" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e2e8f0">Digital twin</text>
+<text x="25" y="199" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8">Project architecture — conceptual overview</text></svg>
