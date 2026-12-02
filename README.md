@@ -26,46 +26,54 @@ Computer Science undergraduate specializing in Artificial Intelligence and Machi
 
 ### Programming
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="36" height="36" alt="" /> <b>Python</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="36" height="36" alt="" /> <b>Java</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="36" height="36" alt="" /> <b>SQL</b>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="44" height="44" alt="Python" /><br /><b>Python</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="44" height="44" alt="Java" /><br /><b>Java</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="44" height="44" alt="SQL" /><br /><b>SQL</b></td>
+  </tr>
+</table>
 
 ### Artificial Intelligence & Data
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" width="36" height="36" alt="" /> <b>OpenCV</b>&nbsp;&nbsp;
-  <img src="assets/icon-paddleocr.svg" width="36" height="36" alt="" /> <b>PaddleOCR</b>&nbsp;&nbsp;
-  <img src="assets/icon-numpy.svg" width="36" height="36" alt="" /> <b>NumPy</b>&nbsp;&nbsp;
-  <img src="assets/icon-pandas.svg" width="36" height="36" alt="" /> <b>Pandas</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" width="36" height="36" alt="" /> <b>TensorFlow Lite</b>&nbsp;&nbsp;
-  <img src="assets/icon-roboflow.svg" width="36" height="36" alt="" /> <b>Roboflow</b>&nbsp;&nbsp;
-  <img src="assets/icon-pillow.svg" width="36" height="36" alt="" /> <b>Pillow</b>&nbsp;&nbsp;
-  <img src="assets/icon-ml-fundamentals.svg" width="36" height="36" alt="" /> <b>ML fundamentals</b>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" width="44" height="44" alt="OpenCV" /><br /><b>OpenCV</b></td>
+    <td align="center"><img src="assets/icon-paddleocr.svg" width="44" height="44" alt="PaddleOCR" /><br /><b>PaddleOCR</b></td>
+    <td align="center"><img src="assets/icon-numpy.svg" width="44" height="44" alt="NumPy" /><br /><b>NumPy</b></td>
+    <td align="center"><img src="assets/icon-pandas.svg" width="44" height="44" alt="Pandas" /><br /><b>Pandas</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" width="44" height="44" alt="TensorFlow Lite" /><br /><b>TensorFlow Lite</b></td>
+    <td align="center"><img src="assets/icon-roboflow.svg" width="44" height="44" alt="Roboflow" /><br /><b>Roboflow</b></td>
+    <td align="center"><img src="assets/icon-pillow.svg" width="44" height="44" alt="Pillow" /><br /><b>Pillow</b></td>
+    <td align="center"><img src="assets/icon-ml-fundamentals.svg" width="44" height="44" alt="ML fundamentals" /><br /><b>ML fundamentals</b></td>
+  </tr>
+</table>
 
 ### Web & Application Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="36" height="36" alt="" /> <b>HTML5</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="36" height="36" alt="" /> <b>CSS3</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="36" height="36" alt="" /> <b>JavaScript</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="36" height="36" alt="" /> <b>Flutter</b>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="44" height="44" alt="HTML5" /><br /><b>HTML5</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="44" height="44" alt="CSS3" /><br /><b>CSS3</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="44" height="44" alt="JavaScript" /><br /><b>JavaScript</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="44" height="44" alt="Flutter" /><br /><b>Flutter</b></td>
+  </tr>
+</table>
 
 ### Software Engineering & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="36" height="36" alt="" /> <b>Git</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="36" height="36" alt="" /> <b>GitHub</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="36" height="36" alt="" /> <b>VS Code</b>&nbsp;&nbsp;
-  <img src="assets/icon-pytest.svg" width="36" height="36" alt="" /> <b>pytest</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="36" height="36" alt="" /> <b>Linux</b>&nbsp;&nbsp;
-  <img src="assets/icon-agile.svg" width="36" height="36" alt="" /> <b>Agile</b>&nbsp;&nbsp;
-  <img src="assets/icon-jira.svg" width="36" height="36" alt="" /> <b>Jira</b>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="36" height="36" alt="" /> <b>Azure AI learning</b>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="44" height="44" alt="Git" /><br /><b>Git</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" height="44" alt="GitHub" /><br /><b>GitHub</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="44" height="44" alt="VS Code" /><br /><b>VS Code</b></td>
+    <td align="center"><img src="assets/icon-pytest.svg" width="44" height="44" alt="pytest" /><br /><b>pytest</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="44" height="44" alt="Linux" /><br /><b>Linux</b></td>
+    <td align="center"><img src="assets/icon-agile.svg" width="44" height="44" alt="Agile" /><br /><b>Agile</b></td>
+    <td align="center"><img src="assets/icon-jira.svg" width="44" height="44" alt="Jira" /><br /><b>Jira</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="44" height="44" alt="Azure AI learning" /><br /><b>Azure AI learning</b></td>
+  </tr>
+</table>
 
 ## 03 — Project Experiments
 
